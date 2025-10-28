@@ -1,0 +1,33 @@
+/* app/components/ProjectsCard.module.css */
+
+.projectGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+/* Estilos para la tarjeta de cada proyecto */
+.projectItem {
+  background: #f9f9f9; /* Un fondo sutil para diferenciarla de la tarjeta principal */
+  border-radius: 8px;
+  padding: 25px; /* Más padding para darle espacio al contenido */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  display: flex; /* Usamos flexbox para controlar mejor el contenido */
+  flex-direction: column; /* Apilamos el contenido verticalmente */
+  text-align: left; /* Alineamos el texto a la izquierda para mejor lectura */
+  border-left: 4px solid var(--secondary-color); /* Un acento de color */
+}
+
+/* Quitamos la clase .projectImage ya que no se usa */
+
+.projectItem h3 {
+  color: var(--secondary-color);
+  margin-top: 0; /* Quitamos el margen superior del título */
+  margin-bottom: 10px;
+}
+
+.projectItem p {
+  padding: 0;
+  font-size: 0.9em;
+  flex-grow: 1; /* Esto hace que el párrafo ocupe el espacio disponible, empujando el botón hacia abajo */
+}
