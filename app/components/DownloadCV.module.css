@@ -1,0 +1,35 @@
+/* app/components/DownloadCV.module.css */
+
+.downloadContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px; /* Espacio entre el texto y el botón */
+  background: #f9f9f9;
+  padding: 20px 25px;
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-color); /* Usamos el color primario como acento */
+  margin-top: 10px;
+}
+
+.downloadText h3 {
+  margin: 0;
+  color: var(--text-color);
+  font-weight: 600;
+  font-size: 1.1em;
+}
+
+.downloadText p {
+  margin: 4px 0 0;
+  font-size: 0.9em;
+  opacity: 0.8;
+}
+
+/* Media query para pantallas pequeñas */
+@media (max-width: 600px) {
+  .downloadContainer {
+    flex-direction: column; /* Apila los elementos verticalmente */
+    align-items: flex-start; /* Alinea todo a la izquierda */
+    text-align: left;
+  }
+}
